@@ -1,0 +1,9 @@
+# Runtime data
+data/*.jsonl
+
+# Editor/OS
+.DS_Store
+*.swp
+
+# Deno
+.deno/

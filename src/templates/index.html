@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ BUSINESS_NAME }} — {{ SLOGAN }}</title>
+    <meta name="description"
+      content="{{DESCRIPTION}} Serving the Oklahoma City metro. Call {{PHONE}}." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="wordmark" href="/">
+          <span class="wordmark-m">M</span>
+          <span class="wordmark-text">Elite <em>Investment Homes</em></span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#work">What We Build</a>
+          <a href="#process">Process</a>
+          <a href="#credentials">Credentials</a>
+          <a href="#contact">Contact</a>
+          <a class="nav-cta" href="{{PHONE_HREF}}">{{ PHONE }}</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Custom &amp; Spec Home Builder · Oklahoma City Metro</p>
+            <h1>{{ SLOGAN }}</h1>
+            <p class="hero-lede">{{ DESCRIPTION }}</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact">Start your build</a>
+              <a class="btn btn-ghost" href="{{PHONE_HREF}}">Call {{ PHONE }}</a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <svg viewBox="0 0 480 420" class="blueprint" role="img">
+              <g class="blueprint-grid">
+                <path d="M0 350 H480" />
+                <path d="M0 380 H480" />
+                <path d="M0 410 H480" />
+              </g>
+              <g class="blueprint-house">
+                <path class="draw" d="M60 350 V210 L240 90 L420 210 V350 Z" />
+                <path class="draw" d="M120 350 V255 H190 V350" />
+                <path class="draw" d="M270 350 V270 H340 V350" />
+                <path class="draw" d="M240 90 V50" />
+                <circle class="draw dot" cx="240" cy="42" r="6" />
+                <path class="draw dim" d="M60 372 H420 M60 366 V378 M420 366 V378" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="owner-strip">
+        <div class="wrap owner-row">
+          <p class="owner-quote">
+        &ldquo;Every lot tells you what it wants to be. My job is building it right the
+        first time — plumb, square, and built to last.&rdquo;
+      </p>
+          <p class="owner-attribution">{{ OWNER }} <span>· Owner, {{ BUSINESS_NAME }}</span></p>
+        </div>
+      </section>
+
+      <section id="work" class="work">
+        <div class="wrap">
+          <p class="eyebrow eyebrow-light">What We Build</p>
+          <div class="work-grid">
+            <article class="work-card">
+              <h2>Custom Homes</h2>
+              <p>
+            Bring your own lot and your own vision. We work directly with you from
+            first sketch through final walkthrough, so the floor plan, finishes, and
+            budget stay yours to decide — not a template's.
+          </p>
+            </article>
+            <article class="work-card">
+              <h2>Spec Homes</h2>
+              <p>
+            Move-in ready homes built on speculation in growing OKC-metro
+            neighborhoods, finished to the same standard as our custom work —
+            for buyers who want quality without the wait.
+          </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="process">
+        <div class="wrap">
+          <p class="eyebrow eyebrow-light">How a Build Runs</p>
+          <ol class="process-list">
+            <li>
+              <span class="process-num">01</span>
+              <h3>Consult</h3>
+              <p>We walk the lot, talk through your goals and budget, and scope the build.</p>
+            </li>
+            <li>
+              <span class="process-num">02</span>
+              <h3>Design</h3>
+              <p>Plans, finishes, and allowances get locked in before a shovel touches dirt.</p>
+            </li>
+            <li>
+              <span class="process-num">03</span>
+              <h3>Build</h3>
+              <p>Licensed trades, scheduled milestones, and direct updates from Melvin.</p>
+            </li>
+            <li>
+              <span class="process-num">04</span>
+              <h3>Deliver</h3>
+              <p>Final walkthrough, punch list closed out, keys in your hand.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="credentials" class="credentials">
+        <div class="wrap">
+          <p class="eyebrow eyebrow-light">On Record</p>
+          <h2 class="credentials-heading">Every job site gets a sign. Here's ours.</h2>
+          <p class="credentials-lede">
+            Walk any active M Elite build and you'll find a site sign posted out front —
+            permit info, our COHBA seal, a way to reach us. Same credentials, right here.
+          </p>
+
+          <div class="seal-row">
+            <a
+              class="seal"
+              href="https://members.cohba.org/directory/Details/m-elite-investments-llc-4336555"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 200 200" class="seal-svg" aria-hidden="true">
+                <defs>
+                  <path id="sealArcCohba" d="M 10,100 A 90,90 0 0 1 190,100" />
+                </defs>
+                <g class="seal-ticks">
+                  <line x1="100" y1="4" x2="100" y2="14" />
+                  <line x1="100" y1="186" x2="100" y2="196" />
+                  <line x1="4" y1="100" x2="14" y2="100" />
+                  <line x1="186" y1="100" x2="196" y2="100" />
+                  <line x1="34.6" y1="34.6" x2="41.7" y2="41.7" />
+                  <line x1="165.4" y1="34.6" x2="158.3" y2="41.7" />
+                  <line x1="34.6" y1="165.4" x2="41.7" y2="158.3" />
+                  <line x1="165.4" y1="165.4" x2="158.3" y2="158.3" />
+                </g>
+                <circle cx="100" cy="100" r="94" class="seal-ring-outer" />
+                <circle cx="100" cy="100" r="78" class="seal-ring-inner" />
+                <text class="seal-arc-text">
+                  <textPath href="#sealArcCohba" startOffset="50%" text-anchor="middle">
+                    HOME BUILDERS ASSOCIATION
+                  </textPath>
+                </text>
+                <text x="100" y="108" class="seal-center-main" text-anchor="middle">COHBA</text>
+                <text x="100" y="128" class="seal-center-sub" text-anchor="middle">
+                  Verified Member
+                </text>
+                <circle cx="100" cy="146" r="2.5" class="seal-dot" />
+              </svg>
+              <span class="seal-label">
+                View our COHBA member profile
+                <span class="seal-arrow" aria-hidden="true">&rarr;</span>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </span>
+            </a>
+
+            <a
+              class="seal"
+              href="https://www.facebook.com/Meliteinvestments/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 200 200" class="seal-svg" aria-hidden="true">
+                <defs>
+                  <path id="sealArcFb" d="M 10,100 A 90,90 0 0 1 190,100" />
+                </defs>
+                <g class="seal-ticks">
+                  <line x1="100" y1="4" x2="100" y2="14" />
+                  <line x1="100" y1="186" x2="100" y2="196" />
+                  <line x1="4" y1="100" x2="14" y2="100" />
+                  <line x1="196" y1="100" x2="186" y2="100" />
+                  <line x1="34.6" y1="34.6" x2="41.7" y2="41.7" />
+                  <line x1="165.4" y1="34.6" x2="158.3" y2="41.7" />
+                  <line x1="34.6" y1="165.4" x2="41.7" y2="158.3" />
+                  <line x1="165.4" y1="165.4" x2="158.3" y2="158.3" />
+                </g>
+                <circle cx="100" cy="100" r="94" class="seal-ring-outer" />
+                <circle cx="100" cy="100" r="78" class="seal-ring-inner" />
+                <text class="seal-arc-text">
+                  <textPath href="#sealArcFb" startOffset="50%" text-anchor="middle">
+                    FOLLOW OUR BUILDS
+                  </textPath>
+                </text>
+                <text x="100" y="118" class="seal-center-fb" text-anchor="middle">f</text>
+                <text x="100" y="140" class="seal-center-sub" text-anchor="middle">
+                  M Elite on Facebook
+                </text>
+                <circle cx="100" cy="152" r="2.5" class="seal-dot" />
+              </svg>
+              <span class="seal-label">
+                See current projects on Facebook
+                <span class="seal-arrow" aria-hidden="true">&rarr;</span>
+                <span class="visually-hidden">(opens in a new tab)</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <div class="wrap contact-grid">
+          <div class="contact-info">
+            <p class="eyebrow eyebrow-light">Start a Conversation</p>
+            <h2>Tell us about your lot, timeline, and budget.</h2>
+            <dl class="contact-details">
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="{{ PHONE_HREF }}">{{ PHONE }}</a></dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:{{ EMAIL }}">{{ EMAIL }}</a></dd>
+              </div>
+              <div>
+                <dt>Serving</dt>
+                <dd>{{ CITY }} metro</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required
+                maxlength="120" />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required
+                maxlength="254" />
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone <span class="optional">(optional)</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30" />
+            </div>
+            <div class="form-row">
+              <label for="message">What are you looking to build?</label>
+              <textarea id="message" name="message" rows="4" required maxlength="2000"></textarea>
+            </div>
+            <!-- Honeypot: hidden from real visitors, left blank by them. -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="website">Website</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <p class="footer-wordmark">{{ BUSINESS_NAME }}</p>
+        <p class="footer-slogan">{{ SLOGAN }}</p>
+        <p
+          class="footer-meta">&copy; {{ YEAR }} {{ BUSINESS_NAME }}. {{ OWNER }}, Owner. {{ PHONE }} · {{ EMAIL }}</p>
+      </div>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
