@@ -12,15 +12,16 @@ serving the Oklahoma City metro, owned by Melvin Haynes.
 
 Deno-native, minimal-dependency by design:
 
-- **Runtime:** Deno (`Deno.serve`, `URLPattern`, `Deno.readTextFile` / `Deno.writeTextFile`,
-  `crypto.randomUUID`) — no Node, no npm framework.
-- **HTTP:** [`jsr:@std/http`](https://jsr.io/@std/http) for status codes and static file serving
-  (`file-server`).
+- **Runtime:** Deno (`Deno.serve`, `URLPattern`, `Deno.stat` / `Deno.open`, `Deno.readTextFile` /
+  `Deno.writeTextFile`, `crypto.randomUUID`) — no Node, no npm framework.
+- **HTTP:** [`jsr:@std/http`](https://jsr.io/@std/http) for status codes (`@std/http/status`) only.
 - **Validation:** [`jsr:@zod/zod`](https://jsr.io/@zod/zod) for the contact form schema.
 - **UI:** plain HTML/CSS/JavaScript, no build step, no client framework.
 
-No web framework (Oak, Express, etc.) — routing is a ~40-line dispatcher over the native
-`URLPattern` API.
+No web framework (Oak, Express, etc.) — routing is a ~50-line dispatcher over the native
+`URLPattern` API, and static file serving is a ~60-line handler over native `Deno.stat` /
+`Deno.open` with an explicit MIME table (`src/lib/content_type.ts`) rather than a third-party
+static-file-server dependency, so asset content-types are deterministic across environments.
 
 ## Architecture
 
@@ -37,10 +38,11 @@ src/
     rate_limit.ts            In-memory fixed-window limiter
     contact_store.ts         Append-only JSONL persistence for leads
     logger.ts                Structured request/error logging
+    content_type.ts          Explicit extension -> MIME type map
   routes/
     page.ts                  GET / — renders src/templates/index.html
     contact.ts                POST /api/contact — validate, rate-limit, persist
-    static.ts                 Fallback static file serving (public/)
+    static.ts                 Fallback static file serving (public/), native Deno.stat/Deno.open
   templates/
     index.html               HTML template (server-side token substitution)
 public/                   Static assets: styles.css, app.js, favicon.svg, robots.txt

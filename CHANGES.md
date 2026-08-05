@@ -2,6 +2,29 @@
 
 All notable changes to this project are documented here.
 
+## [1.0.1] - 2026-08-05
+
+### Fixed
+
+- Static assets (`styles.css`, `app.js`, `favicon.svg`) could be served with an incorrect
+  `text/plain` content-type, or fail with a 500, depending on the local Deno cache/environment. Root
+  cause: static file serving depended on `@std/http/file-server`'s `serveDir`, which pulls in
+  `@std/media-types` (plus `@std/fs`, `@std/streams`, `@std/net`, `@std/html`) transitively for
+  content-type detection — behavior that turned out to be environment-sensitive rather than
+  deterministic. Combined with the strict CSP and `X-Content-Type-Options: nosniff` this project
+  already sets, a wrong content-type made browsers refuse to apply the stylesheet or execute the
+  script outright.
+- Replaced `serveDir` with a ~60-line static handler (`src/routes/static.ts`) built on native
+  `Deno.stat` / `Deno.open` plus an explicit extension → MIME map (`src/lib/content_type.ts`),
+  removing the dependency (and its four transitive `@std/*` packages) entirely. This is also a
+  closer fit for the original "Deno native + `@std/http` + zod only" stack than the convenience
+  file-server was.
+- `deno.json`'s import map now only declares `@std/http/status` (not the unused root `@std/http`
+  module), shrinking `deno.lock` from 14 JSR packages to 4.
+- Added `tests/static_test.ts`: content-type per asset type, HEAD support, 404 on missing files,
+  dotfile and path-traversal rejection, and 405 with an `Allow` header for unsupported methods on a
+  static path.
+
 ## [1.0.0] - 2026-08-04
 
 ### Added
